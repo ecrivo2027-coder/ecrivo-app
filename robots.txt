@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ecrivo2027-coder.github.io/ecrivo-app/sitemap.xml
